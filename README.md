@@ -1,4 +1,4 @@
-# Generative Models Project
+# Generative Models for Image Generation
 
 This project contains three image-generation experiments in [`gans code.ipynb`](./gans%20code.ipynb):
 
@@ -10,7 +10,7 @@ These are separate experiments with different datasets, model definitions, and o
 
 ## What each experiment does
 
-### Q1: Signature VAE and GAN
+### Q1: Signature Generation using VAE and GAN
 
 **Purpose:** Explore two ways to generate signature-like images. The VAE learns a latent representation that can reconstruct and sample images; the GAN learns to generate images that its discriminator cannot distinguish from real signatures. Grayscale conversion and CLAHE emphasize signature strokes, while augmentation expands the relatively small training set.
 
@@ -43,7 +43,7 @@ These are loss values and sample outputs, not a direct measure that generated si
 - VAE/GAN comparison plot: `FAST_VAE_vs_GAN.png` in the notebook's working directory
 - Dataset and augmentation visualizations: `viz_01_...png` through `viz_07_...png` in the notebook's working directory
 
-### Q2: Cat/dog GAN
+### Q2: Cat/dog image Generation using GAN
 
 **Purpose:** Train a separate generator to produce small RGB images from random noise. The dataset is filtered to cats and dogs to focus the experiment on two animal classes.
 
@@ -71,7 +71,7 @@ These are loss values and sample outputs, not a direct measure that generated si
 - Generated sample images: `Q2/generated_images/`
 - Initial architecture smoke-test weights: `models_init.pt` in the working directory. The training cell creates fresh models and does not load this smoke-test checkpoint.
 
-### Q3: Sketch-to-photo conditional GAN
+### Q3: Sketch-to-photo using conditional GAN
 
 **Purpose:** Learn a paired image-to-image mapping: given a facial sketch, generate a corresponding photo. U-Net skip connections carry spatial details from the sketch to the output; the PatchGAN discriminator evaluates local sketch/photo realism; an L1 loss encourages the generated photo to match its paired target.
 
