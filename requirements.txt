@@ -1,0 +1,12 @@
+# PyTorch/torchvision should match the machine's CPU or CUDA setup.
+torch
+torchvision
+
+numpy
+Pillow
+opencv-python
+matplotlib
+scikit-learn
+tqdm
+ipywidgets
+ipykernel

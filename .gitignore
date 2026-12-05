@@ -1,0 +1,5 @@
+# Checkpoint artifacts only
+checkpoints/
+.ipynb_checkpoints/
+Q3/models/checkpoint_epoch_*.pth
+Q2/CIFAR-10-images-master

@@ -1,0 +1,44 @@
+{
+  "train": {
+    "total_sketches": 20655,
+    "total_photos": 20655,
+    "sketch_example_shape": [
+      512,
+      512,
+      3
+    ],
+    "photo_example_shape": [
+      512,
+      512,
+      3
+    ]
+  },
+  "val": {
+    "total_sketches": 1000,
+    "total_photos": 1000,
+    "sketch_example_shape": [
+      512,
+      512,
+      3
+    ],
+    "photo_example_shape": [
+      512,
+      512,
+      3
+    ]
+  },
+  "test": {
+    "total_sketches": 679,
+    "total_photos": 679,
+    "sketch_example_shape": [
+      512,
+      512,
+      3
+    ],
+    "photo_example_shape": [
+      512,
+      512,
+      3
+    ]
+  }
+}
